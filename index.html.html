@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#48206d">
+<title>Әсем — сұлулық дүкені</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--purple:#512477;--deep:#35134f;--pink:#e85b91;--orange:#ff9c4a;--bg:#f7f5fa;--ink:#251b30;--muted:#81778b;--line:#e9e2ef;--white:#fff;--green:#23856b;--shadow:0 12px 35px #32174b14}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{max-width:1280px;padding:0 28px;margin:auto}
+.topline{background:var(--deep);color:#f8efff;font-size:11px}.topline .wrap{min-height:37px;display:flex;align-items:center;justify-content:space-between;gap:12px}.topline b{color:#ffc18d}.top-actions{display:flex;gap:18px;align-items:center}.top-actions a{color:#ffe0f0}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #27113b0b}.head{height:78px;display:flex;align-items:center;gap:25px}.logo{font:700 32px 'Playfair Display';color:var(--purple);white-space:nowrap;line-height:1.02;display:flex;flex-direction:column;align-items:flex-start}.logo span{color:var(--pink);display:inline}.logo small{display:block;font:italic 600 11px 'Playfair Display';letter-spacing:1.1px;color:#a17c9f;margin-top:4px}.search{display:flex;flex:1;max-width:560px;background:#f5f1f8;border:1px solid #e9e0f0;border-radius:10px;overflow:hidden}.search input{border:0;background:transparent;outline:0;padding:13px 15px;flex:1;min-width:50px;font-size:12px}.search button{border:0;background:var(--purple);color:white;padding:0 20px;font-size:12px;font-weight:700}.account{margin-left:auto;display:flex;gap:9px;align-items:center}.account button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px 13px;color:var(--purple);font-size:11px;font-weight:700}.account .signin{background:var(--purple);color:#fff;border-color:var(--purple)}.nav{border-top:1px solid #f0ebf3}.nav .wrap{display:flex;gap:25px;overflow:auto;white-space:nowrap}.nav a{padding:14px 0;font-size:11px;font-weight:700;color:#665775;border-bottom:3px solid transparent}.nav a:hover,.nav a.active{color:var(--pink);border-color:var(--pink)}
+.hero{margin:24px auto 20px;background:linear-gradient(115deg,#391858 0%,#66358b 55%,#a34b88 100%);border-radius:20px;color:white;display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden;min-height:320px}.hero-copy{padding:42px 45px;align-self:center}.eyebrow{font-size:10px;letter-spacing:2px;color:#ffbdcf;font-weight:800}.hero h1{font:600 clamp(36px,4.8vw,60px)/1.06 'Playfair Display';margin:14px 0}.hero p{font-size:13px;line-height:1.8;color:#f1e5f7;max-width:490px}.hero button{background:var(--orange);color:#35134f;border:0;border-radius:9px;padding:13px 19px;font-weight:800;font-size:11px;margin-top:10px}.hero-art{min-height:300px;position:relative;background:radial-gradient(circle at 60% 45%,#eaa3c9 0,#b76caa 27%,#75458f 58%,transparent 59%)}.hero-art img{position:absolute;width:82%;height:88%;right:5%;bottom:0;object-fit:cover;mix-blend-mode:normal;border-radius:120px 120px 0 0;box-shadow:0 0 0 10px #ffffff16}
+.quickcats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:20px auto 35px}.quick{background:white;border:1px solid var(--line);border-radius:13px;padding:17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow);transition:.2s}.quick:hover{transform:translateY(-3px);border-color:#d7c3e6}.quick i{font-style:normal;width:43px;height:43px;border-radius:12px;background:#f2e8f8;display:grid;place-items:center;font-size:22px}.quick b{display:block;color:var(--purple);font-size:12px}.quick small{font-size:10px;color:var(--muted)}
+.section{padding:24px 0 35px;scroll-margin-top:145px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}.section-title h2{font:600 30px 'Playfair Display';color:var(--deep);margin:5px 0 0}.section-title p{font-size:11px;color:var(--muted);margin:0}.tag{font-size:9px;letter-spacing:1.6px;font-weight:800;color:var(--pink);text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s;position:relative}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.photo{height:205px;background:#f0e8f5;position:relative;cursor:pointer}.photo img{width:100%;height:100%;object-fit:cover}.ribbon{position:absolute;top:10px;left:10px;background:#fff;color:var(--purple);font-size:9px;font-weight:800;padding:6px 9px;border-radius:6px}.heart{position:absolute;right:10px;top:10px;border:0;background:#ffffffdf;border-radius:50%;width:30px;height:30px;color:#bd5487}.cardbody{padding:13px}.brandline{font-size:9px;color:#9a8ba4;font-weight:700;text-transform:uppercase;letter-spacing:.7px}.card h3{font:600 17px 'Playfair Display';margin:5px 0;color:#38234b;cursor:pointer}.rating{font-size:10px;color:#b17a27;margin:5px 0}.carddesc{font-size:10px;color:var(--muted);min-height:30px;line-height:1.5}.price-line{display:flex;justify-content:space-between;align-items:center;margin-top:10px}.price{font-weight:800;color:var(--purple);font-size:17px}.old{font-size:10px;color:#a99eae;text-decoration:line-through}.card-actions{display:flex;gap:7px;margin-top:11px}.card-actions button{flex:1;border:1px solid #e4d9ec;background:white;color:var(--purple);padding:9px 5px;border-radius:7px;font-size:9px;font-weight:800}.card-actions .buy{background:var(--purple);color:#fff;border-color:var(--purple)}.empty{padding:30px;background:white;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;grid-column:1/-1}
+.info-strip{background:#f0e8f6;border-radius:14px;padding:19px 22px;display:flex;justify-content:space-between;gap:15px;align-items:center;margin:10px 0 24px}.info-strip b{color:var(--purple)}.info-strip span{font-size:11px;color:#776985}
+.review-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}.box{background:white;border:1px solid var(--line);border-radius:13px;padding:20px}.box h3{font:600 21px 'Playfair Display';color:var(--purple);margin:0 0 12px}.field{margin:10px 0}.field label{display:block;font-size:10px;color:#786b85;font-weight:700;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px;background:#fff;outline:0;font-size:12px}.field textarea{min-height:90px;resize:vertical}.btn{border:0;border-radius:8px;background:var(--purple);color:white;padding:11px 16px;font-size:11px;font-weight:800}.review{padding:13px 0;border-bottom:1px solid var(--line)}.review:last-child{border:0}.review b{color:var(--purple);font-size:12px}.review small{color:#a093ac;font-size:10px}.review p{font-size:12px;line-height:1.6;margin:7px 0 0}
+footer{margin-top:30px;background:#2e1743;color:#e8ddef;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot .logo{color:#f7d8ed}.foot p{font-size:10px;color:#c5b4d1;line-height:1.7}
+.modal{display:none;position:fixed;inset:0;background:#1e102b99;z-index:30;place-items:center;padding:15px;backdrop-filter:blur(4px)}.modal.open{display:grid}.modalbox{background:#fff;width:min(650px,100%);max-height:92vh;overflow:auto;border-radius:16px;padding:23px;box-shadow:0 20px 70px #1c0e2b55}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.modalhead h2{font:600 26px 'Playfair Display';color:var(--purple);margin:0}.close{border:1px solid var(--line);background:white;border-radius:50%;width:34px;height:34px;color:var(--purple);font-size:18px}.detail{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}.detail img{width:100%;height:270px;object-fit:cover;border-radius:12px;background:#f0e8f5}.detail h3{font:600 23px 'Playfair Display';color:var(--purple);margin:7px 0}.detail p{font-size:12px;line-height:1.7;color:#71667c}.detail-meta{font-size:11px;line-height:2;color:#6f627d}.modal-comments{border-top:1px solid var(--line);margin-top:18px;padding-top:15px}.comment{font-size:11px;border-bottom:1px solid #f0ebf3;padding:8px 0}.comment b{color:var(--purple)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#2f1745;color:white;padding:12px 18px;border-radius:9px;font-size:11px;z-index:50;display:none}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.head{gap:12px}.quickcats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{padding:0 15px}.topline .wrap{font-size:9px}.top-actions{gap:8px}.head{height:auto;min-height:70px;flex-wrap:wrap;padding:10px 0}.logo{font-size:27px}.logo small{font-size:10px;letter-spacing:.8px}.search{order:3;max-width:none;flex-basis:100%}.account button{padding:8px;font-size:9px}.nav .wrap{gap:18px}.hero{grid-template-columns:1fr}.hero-copy{padding:30px 25px}.hero-art{min-height:200px}.hero-art img{width:65%;height:100%}.quickcats{gap:8px}.quick{padding:12px;gap:8px}.quick i{width:35px;height:35px;font-size:18px}.grid{grid-template-columns:repeat(2,1fr);gap:9px}.photo{height:155px}.cardbody{padding:10px}.card h3{font-size:15px}.price{font-size:14px}.section-title h2{font-size:25px}.section-title p{display:none}.review-layout,.detail{grid-template-columns:1fr}.detail img{height:210px}.foot{display:block}.info-strip{align-items:flex-start;flex-direction:column}}
+
+.lang-btn{border:1px solid var(--line);background:#fff;color:var(--purple);border-radius:8px;padding:9px 11px;font-size:11px;font-weight:800}
+.cart-btn{position:relative;background:#fff;border:1px solid var(--line);color:var(--purple);border-radius:9px;padding:10px 13px;font-size:11px;font-weight:800}
+.cart-count{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;margin-left:4px;border-radius:20px;background:var(--pink);color:#fff;font-size:10px}
+.sale-section{background:linear-gradient(120deg,#fff0f5,#f5eafa);border:1px solid #f0d9e8;border-radius:18px;padding:20px;margin:8px 0 24px}
+.sale-section .section-title{margin-bottom:15px}
+.sale-price{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sale-badge{position:absolute;right:10px;top:10px;background:#e64f79;color:#fff;border-radius:6px;padding:6px 8px;font-size:10px;font-weight:800}
+.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:13px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.cart-row img{width:76px;height:76px;object-fit:cover;border-radius:10px;background:#f0e8f5}
+.cart-row h4{margin:0 0 5px;color:var(--purple);font:600 16px 'Playfair Display'}
+.cart-row small{color:var(--muted);font-size:10px}
+.qty{display:flex;align-items:center;gap:8px;margin-top:8px}
+.qty button{width:26px;height:26px;border:1px solid var(--line);background:#fff;color:var(--purple);border-radius:6px;font-weight:800}
+.cart-summary{background:#faf7fc;border-radius:12px;padding:16px;margin-top:16px}
+.summary-line{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:12px}
+.summary-line.total{border-top:1px solid var(--line);margin-top:7px;padding-top:13px;font-size:17px;font-weight:800;color:var(--purple)}
+.delivery-note{font-size:10px;color:var(--green);margin-top:8px;line-height:1.5}
+.cart-empty{text-align:center;padding:35px 10px;color:var(--muted)}
+@media(max-width:620px){.cart-row{grid-template-columns:58px 1fr}.cart-row img{width:58px;height:58px}.cart-row>strong{grid-column:2}.lang-btn,.cart-btn{padding:8px;font-size:9px}}
+
+
+.feature-btn{border:1px solid var(--line);background:#fff;color:var(--purple);border-radius:8px;padding:8px 10px;font-size:10px;font-weight:800}
+.feature-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}
+.mini-action{border:1px solid var(--line);background:#fff;color:var(--purple);border-radius:7px;padding:7px 8px;font-size:10px;font-weight:800}
+.modalbox.wide{width:min(850px,100%)}
+.admin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.admin-stat{background:#f7f1fa;padding:14px;border-radius:10px}
+.admin-stat b{display:block;color:var(--purple);font-size:20px}
+.admin-stat small{color:var(--muted);font-size:10px}
+.admin-product{display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+.admin-product input{max-width:110px;padding:7px;border:1px solid var(--line);border-radius:6px}
+.history-item{padding:13px 0;border-bottom:1px solid var(--line)}
+.status-pill{display:inline-block;padding:5px 8px;border-radius:20px;background:#f2e8f8;color:var(--purple);font-size:10px;font-weight:800}
+.compare-table{width:100%;border-collapse:collapse;font-size:11px}
+.compare-table td,.compare-table th{border-bottom:1px solid var(--line);padding:10px;text-align:left}
+.compare-table th{color:var(--purple)}
+@media(max-width:620px){.admin-grid{grid-template-columns:1fr 1fr}.compare-table{font-size:9px}.compare-table td,.compare-table th{padding:6px}}
+
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap"><div>✦ <b>Әсемдік әлеміне қош келдіңіз!</b> Жаңа топтамалар мен тиімді бағалар</div><div class="top-actions"><span id="clock">--:--:--</span><a href="tel:+77000000000">Әкімші: +7 700 000 00 00</a></div></div></div>
+<header><div class="wrap head"><a class="logo" href="#home">Әсем<span>✿</span><small>сұлулық дүкені</small></a><div class="search"><input id="search" placeholder="Косметика, бренд немесе тауар іздеу..."><button onclick="searchNow()">Іздеу</button></div><div class="account"><button class="lang-btn" id="langBtn" onclick="toggleLang()">RU</button><button class="cart-btn" onclick="openCart()">🛒 <span data-i18n="cart">Себет</span><span class="cart-count" id="cartCount">0</span></button><button id="accountBtn" onclick="openAuth()">♙ Кіру</button><button onclick="openAuth()" data-i18n="register">Тіркелу</button></div></div><nav class="nav"><div class="wrap"><a class="active" href="#home" data-i18n="home">Басты бет</a><a href="#bestsellers" data-i18n="bestsellers">Көп сатылған тауарлар</a><a href="#all" data-i18n="allProducts">Барлық косметика</a><a href="#care" data-i18n="care">Күтім (уход)</a><a href="#makeup" data-i18n="makeup">Декоративті косметика</a><a href="#brands" data-i18n="brands">Брендтік тауарлар</a><a href="#reviews" data-i18n="reviews">Пікірлер</a></div></nav></header>
+<main class="wrap">
+<section class="hero" id="home"><div class="hero-copy"><div class="eyebrow">ӨЗІҢЕ АРНАЛҒАН СҰЛУЛЫҚ</div><h1>Әсемдікке<br>бір қадам.</h1><p>Күнделікті күтім мен сүйікті косметикаңды бір жерден тап. Танымал брендтер, жаңа түскен тауарлар және сенімді сатып алу тәжірибесі.</p><button onclick="document.querySelector('#all').scrollIntoView()">САУДАНЫ БАСТАУ →</button></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85" alt="Косметика топтамасы"></div></section>
+<div class="quickcats"><a class="quick" href="#care"><i>🧴</i><span><b>Күтім косметикасы</b><small>Бет пен дене күтімі</small></span></a><a class="quick" href="#makeup"><i>💄</i><span><b>Декоративті косметика</b><small>Макияжға арналған</small></span></a><a class="quick" href="#brands"><i>💎</i><span><b>Брендтік тауарлар</b><small>Таңдаулы брендтер</small></span></a><a class="quick" href="#bestsellers"><i>🔥</i><span><b>Хит тауарлар</b><small>Көп сұраныстағы өнімдер</small></span></a></div>
+
+<div class="feature-row" style="justify-content:flex-end;margin:0 0 16px">
+ <button class="feature-btn" onclick="openWishlist()">♡ <span data-i18n="wishlist">Таңдаулылар</span> <span id="wishCount">0</span></button>
+ <button class="feature-btn" onclick="openCompare()">⇄ <span data-i18n="compare">Салыстыру</span> <span id="compareCount">0</span></button>
+ <button class="feature-btn" onclick="openHistory()" data-i18n="orders">Менің тапсырыстарым</button>
+ <button class="feature-btn" onclick="openAdmin()" data-i18n="admin">Әкімші панелі</button>
+</div>
+
+<div class="info-strip"><div><b>✦ Жаңа тауарлар күн сайын</b><br><span>Әр өнімнің дүкенге келген күні мен уақыты көрсетіледі</span></div><span id="today"></span></div>
+<section class="section sale-section" id="discounts"><div class="section-title"><div><div class="tag" data-i18n="limitedOffers">Выгодные предложения</div><h2>🏷️ <span data-i18n="discountTitle">Товары со скидкой</span></h2></div><p data-i18n="discountSub">Успейте купить по специальной цене</p></div><div class="grid" id="saleGrid"></div></section>
+<section class="section" id="bestsellers"><div class="section-title"><div><div class="tag">Сатып алушылар таңдауы</div><h2>🔥 Ең көп сатылған тауарлар</h2></div><p>Сатылым саны бойынша үздіктер</p></div><div class="grid" id="bestGrid"></div></section>
+<section class="section" id="all"><div class="section-title"><div><div class="tag">Біздің топтама</div><h2>Барлық косметика</h2></div><p id="countAll"></p></div><div class="grid" id="allGrid"></div></section>
+<section class="section" id="care"><div class="section-title"><div><div class="tag">Күнделікті күтім</div><h2>🧴 Күтім косметикасы</h2></div><p>Тері мен шаш күтіміне арналған</p></div><div class="grid" id="careGrid"></div></section>
+<section class="section" id="makeup"><div class="section-title"><div><div class="tag">Өзіңді көрсет</div><h2>💄 Декоративті косметика</h2></div><p>Макияжға арналған таңдаулар</p></div><div class="grid" id="makeupGrid"></div></section>
+<section class="section" id="brands"><div class="section-title"><div><div class="tag">Түпнұсқа брендтер</div><h2>💎 Брендтік тауарлар</h2></div><p>Бренд, баға, дүкенге келген күні мен уақыты</p></div><div class="grid" id="brandGrid"></div></section>
+<section class="section" id="reviews"><div class="section-title"><div><div class="tag">Сатып алушылар пікірі</div><h2>Пікірлер мен бағалар</h2></div><p>Пікір қалдыру үшін аккаунтқа кіріңіз</p></div><div class="review-layout"><div class="box"><h3>Пікір қалдыру</h3><div class="field"><label>Тауарды таңдаңыз</label><select id="reviewProduct"></select></div><div class="field"><label>Бағаңыз</label><select id="reviewRating"><option value="5">★★★★★ — Өте жақсы</option><option value="4">★★★★☆ — Жақсы</option><option value="3">★★★☆☆ — Орташа</option><option value="2">★★☆☆☆ — Нашар</option><option value="1">★☆☆☆☆ — Өте нашар</option></select></div><div class="field"><label>Пікіріңіз</label><textarea id="reviewText" placeholder="Тауар туралы ойыңызды жазыңыз..."></textarea></div><button class="btn" onclick="addReview()">Пікір жариялау</button></div><div class="box"><h3>Сатып алушылар не дейді?</h3><div id="reviewList"></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><div class="logo">Әсем<span>✿</span></div><p>Сұлулық пен күтімге арналған онлайн дүкен.<br>Сұрақтар бойынша әкімшіге хабарласыңыз: +7 700 000 00 00</p></div><div><b>Бөлімдер</b><p><a href="#care">Күтім</a> · <a href="#makeup">Макияж</a> · <a href="#brands">Брендтер</a><br>© 2026 Әсем дүкені</p></div></div></footer>
+<div class="modal" id="authModal"><div class="modalbox"><div class="modalhead"><h2 id="authTitle">Аккаунтқа кіру</h2><button class="close" onclick="closeModal('authModal')">×</button></div><div class="field"><label>Атыңыз</label><input id="userName" placeholder="Атыңызды енгізіңіз"></div><div class="field"><label>Электрондық пошта</label><input id="userEmail" type="email" placeholder="name@example.com"></div><div class="field"><label>Құпиясөз</label><input id="userPass" type="password" placeholder="Құпиясөз"></div><button class="btn" style="width:100%" onclick="login()">Жалғастыру</button><p style="font-size:10px;color:#94889d;line-height:1.6">Бұл нұсқада аккаунт осы браузерде сақталады. Барлық келушіге ортақ аккаунттар мен пікірлер үшін серверлік база қосу қажет.</p></div></div>
+<div class="modal" id="detailModal"><div class="modalbox"><div class="modalhead"><h2>Тауар туралы толық ақпарат</h2><button class="close" onclick="closeModal('detailModal')">×</button></div><div id="detailContent"></div></div></div>
+
+<div class="modal" id="cartModal"><div class="modalbox"><div class="modalhead"><h2 data-i18n="cartTitle">Корзина</h2><button class="close" onclick="closeModal('cartModal')">×</button></div><div id="cartItems"></div><div class="cart-summary" id="cartSummary"></div><div class="field"><label data-i18n="promoLabel">Промокод</label><div style="display:flex;gap:8px"><input id="promoCode" placeholder="ASEM10" style="flex:1"><button class="btn" onclick="applyPromo()" data-i18n="applyPromo">Применить</button></div><small id="promoMessage" style="color:var(--green)"></small></div><div class="field"><label data-i18n="deliveryAddress">Адрес доставки</label><input id="deliveryAddress" placeholder="Город, улица, дом / Город, улица, дом"></div><button class="btn" style="width:100%;margin-top:10px" onclick="checkout()" data-i18n="checkout">Оформить заказ</button><p style="font-size:10px;color:#94889d;line-height:1.6" data-i18n="demoCheckout">Демонстрационная версия: заказ не отправляется в реальную службу доставки.</p></div></div>
+
+
+<div class="modal" id="wishlistModal"><div class="modalbox"><div class="modalhead"><h2 data-i18n="wishlistTitle">Таңдаулылар</h2><button class="close" onclick="closeModal('wishlistModal')">×</button></div><div id="wishlistItems"></div></div></div>
+<div class="modal" id="compareModal"><div class="modalbox wide"><div class="modalhead"><h2 data-i18n="compareTitle">Тауарларды салыстыру</h2><button class="close" onclick="closeModal('compareModal')">×</button></div><div id="compareItems"></div></div></div>
+<div class="modal" id="historyModal"><div class="modalbox"><div class="modalhead"><h2 data-i18n="ordersTitle">Тапсырыстар тарихы</h2><button class="close" onclick="closeModal('historyModal')">×</button></div><div id="historyItems"></div></div></div>
+<div class="modal" id="adminModal"><div class="modalbox wide"><div class="modalhead"><h2 data-i18n="adminTitle">Әкімші панелі</h2><button class="close" onclick="closeModal('adminModal')">×</button></div><div id="adminContent"></div></div></div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const $=id=>document.getElementById(id),money=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'kk-KZ')+' ₸',now=()=>new Date().toLocaleString(lang==='ru'?'ru-RU':'kk-KZ');
+let lang=localStorage.getItem('asem_lang')||'kk';
+const translations={
+ kk:{cart:'Себет',register:'Тіркелу',home:'Басты бет',bestsellers:'Көп сатылған тауарлар',allProducts:'Барлық косметика',care:'Күтім (уход)',makeup:'Декоративті косметика',brands:'Брендтік тауарлар',reviews:'Пікірлер',limitedOffers:'Арнайы ұсыныстар',discountTitle:'Жеңілдіктегі тауарлар',discountSub:'Тиімді бағамен сатып алып үлгеріңіз',cartTitle:'Себет',deliveryAddress:'Жеткізу мекенжайы',checkout:'Тапсырысты рәсімдеу',demoCheckout:'Демо-нұсқа: тапсырыс нақты жеткізу қызметіне жіберілмейді.',searchPlaceholder:'Косметика, бренд немесе тауар іздеу...',search:'Іздеу',login:'♙ Кіру',buy:'Себетке салу',details:'Толығырақ',emptyCart:'Себетіңіз әзірге бос.',subtotal:'Тауарлар құны',delivery:'Жеткізу',total:'Жалпы сомасы',freeDelivery:'30 000 ₸-ден жоғары тапсырысқа жеткізу тегін.',deliveryPaid:'Жеткізу құны — 1 500 ₸. 30 000 ₸-ге жеткізіңіз — тегін болады!',addressRequired:'Жеткізу мекенжайын енгізіңіз.',orderDone:'Тапсырысыңыз демо режимде рәсімделді!',added:'Себетке қосылды',outOfStock:'Бұл тауар уақытша жоқ',sale:'ЖЕҢІЛДІК',sold:'сатылым',stock:'Қоймада',brand:'Бренд',addedCart:'Тауар себетке қосылды!',removed:'Тауар себеттен алынды',reviewLogin:'Пікір жазу үшін алдымен аккаунтқа кіріңіз',reviewText:'Пікір мәтінін жазыңыз',reviewAdded:'Пікіріңіз қосылды!',fillFields:'Барлық жолды толтырыңыз',welcome:'Қош келдіңіз, ',logout:'Аккаунттан шықтыңыз',noProducts:'Бұл бөлімде әзірге тауар жоқ.',count:'тауар',wishlist:'Таңдаулылар',compare:'Салыстыру',orders:'Тапсырыстарым',admin:'Әкімші панелі',wishlistTitle:'Таңдаулылар',compareTitle:'Тауарларды салыстыру',ordersTitle:'Тапсырыстар тарихы',adminTitle:'Әкімші панелі',promoLabel:'Промокод',applyPromo:'Қолдану',promoApplied:'ASEM10 промокоды қолданылды: 10% жеңілдік',promoInvalid:'Промокод жарамсыз',discount:'Промокод жеңілдігі',noOrders:'Әзірге тапсырыс жоқ.',remove:'Өшіру',status:'Мәртебесі',orderNumber:'Тапсырыс №',productName:'Тауар',quantity:'Саны',priceLabel:'Бағасы',save:'Сақтау',addProduct:'Жаңа тауар қосу',productTitle:'Тауар атауы',productPrice:'Бағасы',stockLabel:'Қойма саны',adminSaved:'Әкімші өзгерістері сақталды',adminDemo:'Демо әкімші панелі: нақты серверге қосылмаған.',tracking:'Тапсырысты бақылау',noCompare:'Салыстыру үшін тауар таңдаңыз.'},
+ ru:{cart:'Корзина',register:'Регистрация',home:'Главная',bestsellers:'Хиты продаж',allProducts:'Вся косметика',care:'Уходовая косметика',makeup:'Декоративная косметика',brands:'Брендовые товары',reviews:'Отзывы',limitedOffers:'Специальные предложения',discountTitle:'Товары со скидкой',discountSub:'Успейте купить по специальной цене',cartTitle:'Корзина',deliveryAddress:'Адрес доставки',checkout:'Оформить заказ',demoCheckout:'Демонстрационная версия: заказ не отправляется в реальную службу доставки.',searchPlaceholder:'Поиск косметики, бренда или товара...',search:'Найти',login:'♙ Войти',buy:'В корзину',details:'Подробнее',emptyCart:'Ваша корзина пока пуста.',subtotal:'Стоимость товаров',delivery:'Доставка',total:'Итого к оплате',freeDelivery:'Бесплатная доставка при заказе от 30 000 ₸.',deliveryPaid:'Доставка — 1 500 ₸. Добавьте товары до 30 000 ₸ для бесплатной доставки!',addressRequired:'Введите адрес доставки.',orderDone:'Заказ оформлен в демо-режиме!',added:'Добавлено в корзину',outOfStock:'Этот товар временно отсутствует',sale:'СКИДКА',sold:'продаж',stock:'В наличии',brand:'Бренд',addedCart:'Товар добавлен в корзину!',removed:'Товар удалён из корзины',reviewLogin:'Войдите в аккаунт, чтобы оставить отзыв',reviewText:'Напишите текст отзыва',reviewAdded:'Ваш отзыв добавлен!',fillFields:'Заполните все поля',welcome:'Добро пожаловать, ',logout:'Вы вышли из аккаунта',noProducts:'В этом разделе пока нет товаров.',count:'товаров',wishlist:'Избранное',compare:'Сравнить',orders:'Мои заказы',admin:'Панель продавца',wishlistTitle:'Избранное',compareTitle:'Сравнение товаров',ordersTitle:'История заказов',adminTitle:'Панель продавца',promoLabel:'Промокод',applyPromo:'Применить',promoApplied:'Промокод ASEM10 применён: скидка 10%',promoInvalid:'Промокод недействителен',discount:'Скидка по промокоду',noOrders:'Заказов пока нет.',remove:'Удалить',status:'Статус',orderNumber:'Заказ №',productName:'Товар',quantity:'Количество',priceLabel:'Цена',save:'Сохранить',addProduct:'Добавить товар',productTitle:'Название товара',productPrice:'Цена',stockLabel:'Количество на складе',adminSaved:'Изменения сохранены',adminDemo:'Демо-панель продавца: не подключена к серверу.',tracking:'Отслеживание заказа',noCompare:'Выберите товары для сравнения.'}
+};
+const t=k=>translations[lang][k]||k;
+function applyLang(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-i18n]').forEach(el=>{let k=el.dataset.i18n;if(translations[lang][k])el.textContent=translations[lang][k]});
+ $('langBtn').textContent=lang==='kk'?'RU':'ҚАЗ';
+ $('search').placeholder=t('searchPlaceholder');
+ $('accountBtn').textContent=currentUser?'♙ '+currentUser.name:t('login');
+ render();
+}
+function toggleLang(){lang=lang==='kk'?'ru':'kk';localStorage.setItem('asem_lang',lang);applyLang()}
+const seed=[
+{id:'p1',name:'Ылғалдандыратын бет сарысуы',brand:'COSRX',price:9900,oldPrice:11900,category:'care',stock:12,sold:38,desc:'Теріні ылғалдандырып, балғын әрі жұмсақ күйде сақтауға көмектесетін күнделікті сарысу.',arrival:'2026-11-28',time:'10:30',image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80',rating:4.9},
+{id:'p2',name:'Ерінге арналған жылтыр тинт',brand:'Dior',price:15900,oldPrice:18900,category:'makeup',stock:8,sold:34,desc:'Ерінге нәзік реңк пен жылтыр көрініс береді. Күнделікті макияжға лайық.',arrival:'2026-11-29',time:'12:15',image:'https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=80',rating:4.8},
+{id:'p3',name:'Күннен қорғайтын крем SPF 50+',brand:'Beauty of Joseon',price:7900,oldPrice:8900,category:'care',stock:15,sold:31,desc:'Күнделікті қолдануға арналған жеңіл күннен қорғайтын крем.',arrival:'2026-11-27',time:'09:45',image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80',rating:4.9},
+{id:'p4',name:'Гүлді хош иісті әтір',brand:'Chanel',price:35900,category:'brand',stock:5,sold:27,desc:'Нәзік гүлді хош иіс. Сыйлыққа да, күнделікті қолдануға да жарайды.',arrival:'2026-11-26',time:'16:20',image:'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80',rating:5},
+{id:'p5',name:'Бетке арналған жұмсақ тазартқыш',brand:'CeraVe',price:7500,category:'care',stock:20,sold:24,desc:'Бет терісін құрғатпай тазартуға арналған жұмсақ құрал.',arrival:'2026-11-30',time:'11:05',image:'https://images.unsplash.com/photo-1600428853876-fb5a850b444f?auto=format&fit=crop&w=700&q=80',rating:4.7},
+{id:'p6',name:'Қызғылт реңкті опа',brand:'Rare Beauty',price:13900,oldPrice:16900,category:'makeup',stock:7,sold:22,desc:'Бетке табиғи реңк беретін жеңіл текстуралы өнім.',arrival:'2026-11-30',time:'14:40',image:'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80',rating:4.8},
+{id:'p7',name:'Шашқа арналған нәрлендіруші май',brand:'L’Oréal',price:5900,oldPrice:6800,category:'care',stock:11,sold:18,desc:'Шашты жұмсартып, жылтырлығын арттыруға арналған май.',arrival:'2026-11-25',time:'13:00',image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80',rating:4.6},
+{id:'p8',name:'Көзге арналған тушь',brand:'Maybelline',price:5900,category:'makeup',stock:16,sold:17,desc:'Кірпіктерге айқындық пен көлем беретін тушь.',arrival:'2026-11-24',time:'15:10',image:'https://images.unsplash.com/photo-1631214540242-4a3c6c4e8f0c?auto=format&fit=crop&w=700&q=80',rating:4.5},
+{id:'p9',name:'Қалпына келтіретін түнгі крем',brand:'LANEIGE',price:11900,oldPrice:14500,category:'brand',stock:9,sold:15,desc:'Түнгі күтімге арналған нәрлендіруші крем.',arrival:'2026-11-29',time:'17:25',image:'https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?auto=format&fit=crop&w=700&q=80',rating:4.8},
+{id:'p10',name:'Ылғалдандыратын ерін бальзамы',brand:'NIVEA',price:2500,category:'makeup',stock:30,sold:14,desc:'Ерінді жұмсартып, құрғаудан қорғауға көмектеседі.',arrival:'2026-12-01',time:'09:20',image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80',rating:4.6},
+{id:'p11',name:'Бетке арналған тоналды негіз',brand:'Fenty Beauty',price:21900,category:'brand',stock:6,sold:12,desc:'Тері реңін біркелкі көрсетуге арналған тоналды құрал.',arrival:'2026-12-01',time:'12:50',image:'https://images.unsplash.com/photo-1522335789203-a2a0c2f5a6a4?auto=format&fit=crop&w=700&q=80',rating:4.7},
+{id:'p12',name:'Шашқа арналған күтім маскасы',brand:'Garnier',price:5200,category:'care',stock:13,sold:10,desc:'Шашты нәрлендіруге және жұмсартуға арналған маска.',arrival:'2026-12-02',time:'10:00',image:'https://images.unsplash.com/photo-1600428853876-fb5a850b444f?auto=format&fit=crop&w=700&q=80',rating:4.5}
+];
+let products=JSON.parse(localStorage.getItem('asem_products')||'null')||seed;
+let reviews=JSON.parse(localStorage.getItem('asem_reviews')||'null')||[
+ {user:'Айдана',product:'Ылғалдандыратын бет сарысуы',rating:5,text:'Өте ұнады, теріге жақсы сіңеді!',date:'01.12.2026'},
+ {user:'Мадина',product:'Ерінге арналған жылтыр тинт',rating:5,text:'Түсі әдемі, сапасы керемет.',date:'30.11.2026'}
+];
+let currentUser=JSON.parse(localStorage.getItem('asem_user')||'null');
+let cart=JSON.parse(localStorage.getItem('asem_cart')||'{}');
+let wishlist=JSON.parse(localStorage.getItem('asem_wishlist')||'[]');
+let compareList=JSON.parse(localStorage.getItem('asem_compare')||'[]');
+let orders=JSON.parse(localStorage.getItem('asem_orders')||'[]');
+let promoApplied=localStorage.getItem('asem_promo')==='ASEM10';
+function persist(){localStorage.setItem('asem_products',JSON.stringify(products));localStorage.setItem('asem_reviews',JSON.stringify(reviews))}
+function saveCart(){localStorage.setItem('asem_cart',JSON.stringify(cart));updateCartCount()}
+function notify(msg){let el=$('toast');el.textContent=msg;el.style.display='block';setTimeout(()=>el.style.display='none',2400)}
+function productCard(p){
+ const discounted=p.oldPrice&&p.oldPrice>p.price,discount=discounted?Math.round((1-p.price/p.oldPrice)*100):0;
+ return `<article class="card"><div class="photo" onclick="details('${p.id}')"><img src="${p.image}" alt="${p.name}" onerror="this.style.display='none'"><span class="ribbon">${p.category==='care'?(lang==='ru'?'УХОД':'КҮТІМ'):p.category==='makeup'?(lang==='ru'?'МАКИЯЖ':'МАКИЯЖ'):(lang==='ru'?'БРЕНД':'БРЕНД')}</span>${discounted?`<span class="sale-badge">-${discount}%</span>`:''}<button class="heart" onclick="event.stopPropagation();toggleWish('${p.id}')">${wishlist.includes(p.id)?'♥':'♡'}</button></div><div class="cardbody"><div class="brandline">${p.brand}</div><h3 onclick="details('${p.id}')">${p.name}</h3><div class="rating">★ ${p.rating||'4.8'} · ${p.sold||0} ${t('sold')}</div><div class="carddesc">${p.desc}</div><div class="price-line"><div class="sale-price"><span class="price">${money(p.price)}</span>${discounted?`<span class="old">${money(p.oldPrice)}</span>`:''}</div></div><div class="card-actions"><button class="buy" onclick="addToCart('${p.id}')">${t('buy')}</button><button onclick="details('${p.id}')">${t('details')}</button></div><div class="feature-row"><button class="mini-action" onclick="toggleCompare('${p.id}')">⇄ ${t('compare')}</button><button class="mini-action" onclick="toggleWish('${p.id}')">♡ ${t('wishlist')}</button></div></div></article>`
+}
+function fill(id,arr){$(id).innerHTML=arr.length?arr.map(productCard).join(''):`<div class="empty">${t('noProducts')}</div>`}
+function render(){
+ let q=$('search').value.toLowerCase(),list=products.filter(p=>(p.name+' '+p.brand+' '+p.desc).toLowerCase().includes(q));
+ $('countAll').textContent=list.length+' '+t('count');
+ fill('saleGrid',list.filter(p=>p.oldPrice&&p.oldPrice>p.price));
+ fill('bestGrid',[...list].sort((a,b)=>(b.sold||0)-(a.sold||0)).slice(0,4));
+ fill('allGrid',list);fill('careGrid',list.filter(p=>p.category==='care'));fill('makeupGrid',list.filter(p=>p.category==='makeup'));fill('brandGrid',list.filter(p=>p.category==='brand'));
+ $('reviewProduct').innerHTML=products.map(p=>`<option>${p.name}</option>`).join('');
+ $('reviewList').innerHTML=reviews.slice().reverse().map(r=>`<div class="review"><b>${r.user}</b> <span style="color:#bd842e">${'★'.repeat(r.rating)}</span><br><small>${r.product} · ${r.date}</small><p>${r.text}</p></div>`).join('')||'<p>Әзірге пікір жоқ.</p>';
+ if(currentUser){$('accountBtn').textContent='♙ '+currentUser.name;$('accountBtn').onclick=logout}else{$('accountBtn').textContent=t('login');$('accountBtn').onclick=openAuth}
+ updateCartCount();updateFeatureCounts();
+}
+function searchNow(){render();$('all').scrollIntoView()}
+function addToCart(id){
+ let p=products.find(x=>x.id===id);if(!p)return;
+ let qty=cart[id]||0;if(qty>=p.stock){notify(t('outOfStock'));return}
+ cart[id]=qty+1;saveCart();notify(t('addedCart'));
+}
+function updateCartCount(){$('cartCount').textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function cartTotals(){
+ let subtotal=Object.entries(cart).reduce((sum,[id,qty])=>{let p=products.find(x=>x.id===id);return sum+(p?p.price*qty:0)},0);
+ let discount=promoApplied?Math.round(subtotal*0.10):0;
+ let delivery=subtotal===0||subtotal>=30000?0:1500;
+ return {subtotal,discount,delivery,total:subtotal-discount+delivery};
+}
+function renderCart(){
+ let entries=Object.entries(cart).filter(([id,qty])=>qty>0&&products.some(p=>p.id===id));
+ $('cartItems').innerHTML=entries.length?entries.map(([id,qty])=>{let p=products.find(x=>x.id===id);return `<div class="cart-row"><img src="${p.image}" alt="${p.name}"><div><h4>${p.name}</h4><small>${money(p.price)} × ${qty}</small><div class="qty"><button onclick="changeQty('${id}',-1)">−</button><b>${qty}</b><button onclick="changeQty('${id}',1)">+</button><button onclick="removeCartItem('${id}')" title="Удалить">×</button></div></div><strong>${money(p.price*qty)}</strong></div>`}).join(''):`<div class="cart-empty">🛍️<p>${t('emptyCart')}</p></div>`;
+ let x=cartTotals();
+ $('cartSummary').innerHTML=`<div class="summary-line"><span>${t('subtotal')}</span><b>${money(x.subtotal)}</b></div><div class="summary-line"><span>${t('delivery')}</span><b>${x.delivery===0?(lang==='ru'?'Бесплатно':'Тегін'):money(x.delivery)}</b></div>${x.discount?`<div class="summary-line"><span>${t('discount')}</span><b style="color:var(--green)">−${money(x.discount)}</b></div>`:''}<div class="summary-line total"><span>${t('total')}</span><span>${money(x.total)}</span></div><div class="delivery-note">${x.subtotal>=30000?t('freeDelivery'):t('deliveryPaid')}</div>`;
+}
+function openCart(){renderCart();$('cartModal').classList.add('open')}
+function changeQty(id,delta){let p=products.find(x=>x.id===id);let next=(cart[id]||0)+delta;if(next<=0)delete cart[id];else if(next<=p.stock)cart[id]=next;else notify(t('outOfStock'));saveCart();renderCart()}
+function removeCartItem(id){delete cart[id];saveCart();renderCart();notify(t('removed'))}
+function checkout(){
+ let entries=Object.entries(cart).filter(([id,qty])=>qty>0);
+ if(!entries.length){notify(t('emptyCart'));return}
+ if(!$('deliveryAddress').value.trim()){notify(t('addressRequired'));$('deliveryAddress').focus();return}
+ for(let [id,qty] of entries){let p=products.find(x=>x.id===id);if(!p||p.stock<qty){notify(t('outOfStock'));return}}
+ entries.forEach(([id,qty])=>{let p=products.find(x=>x.id===id);p.stock-=qty;p.sold=(p.sold||0)+qty});
+ let totals=cartTotals();
+ orders.push({number:Date.now().toString().slice(-7),date:new Date().toLocaleString(lang==='ru'?'ru-RU':'kk-KZ'),status:lang==='ru'?'Принят':'Қабылданды',total:totals.total,address:$('deliveryAddress').value.trim(),items:entries.map(([id,qty])=>({name:products.find(p=>p.id===id).name,qty}))});
+ saveExtras();persist();cart={};saveCart();promoApplied=false;localStorage.removeItem('asem_promo');closeModal('cartModal');render();notify(t('orderDone'));
+}
+
+function saveExtras(){
+ localStorage.setItem('asem_wishlist',JSON.stringify(wishlist));
+ localStorage.setItem('asem_compare',JSON.stringify(compareList));
+ localStorage.setItem('asem_orders',JSON.stringify(orders));
+}
+function updateFeatureCounts(){
+ $('wishCount').textContent=wishlist.length;
+ $('compareCount').textContent=compareList.length;
+}
+function toggleWish(id){
+ wishlist=wishlist.includes(id)?wishlist.filter(x=>x!==id):[...wishlist,id];
+ saveExtras();updateFeatureCounts();render();
+ notify(wishlist.includes(id)?(lang==='ru'?'Добавлено в избранное':'Таңдаулыларға қосылды'):(lang==='ru'?'Удалено из избранного':'Таңдаулылардан өшірілді'));
+}
+function openWishlist(){
+ let arr=products.filter(p=>wishlist.includes(p.id));
+ $('wishlistItems').innerHTML=arr.length?arr.map(p=>`<div class="history-item"><b>${p.name}</b><p>${money(p.price)}</p><button class="mini-action" onclick="addToCart('${p.id}')">${t('buy')}</button><button class="mini-action" onclick="toggleWish('${p.id}');openWishlist()">${t('remove')}</button></div>`).join():`<div class="cart-empty">${lang==='ru'?'Список избранного пуст':'Таңдаулылар әзірге бос'}</div>`;
+ $('wishlistModal').classList.add('open');
+}
+function toggleCompare(id){
+ if(compareList.includes(id))compareList=compareList.filter(x=>x!==id);
+ else if(compareList.length<4)compareList.push(id);
+ else {notify(lang==='ru'?'Можно сравнить максимум 4 товара':'Ең көбі 4 тауарды салыстыруға болады');return}
+ saveExtras();updateFeatureCounts();render();
+ notify(lang==='ru'?'Список сравнения обновлён':'Салыстыру тізімі жаңартылды');
+}
+function openCompare(){
+ let arr=products.filter(p=>compareList.includes(p.id));
+ $('compareItems').innerHTML=arr.length?`<table class="compare-table"><tr><th>${lang==='ru'?'Параметр':'Көрсеткіш'}</th>${arr.map(p=>`<th>${p.name}</th>`).join('')}</tr><tr><td>${t('priceLabel')}</td>${arr.map(p=>`<td>${money(p.price)}</td>`).join('')}</tr><tr><td>${t('brand')}</td>${arr.map(p=>`<td>${p.brand}</td>`).join('')}</tr><tr><td>${t('stockLabel')}</td>${arr.map(p=>`<td>${p.stock}</td>`).join('')}</tr><tr><td>★</td>${arr.map(p=>`<td>${p.rating||'4.8'}</td>`).join('')}</tr><tr><td></td>${arr.map(p=>`<td><button class="mini-action" onclick="toggleCompare('${p.id}');openCompare()">${t('remove')}</button></td>`).join('')}</tr></table>`:t('noCompare');
+ $('compareModal').classList.add('open');
+}
+function applyPromo(){
+ let code=$('promoCode').value.trim().toUpperCase();
+ if(code==='ASEM10'){promoApplied=true;localStorage.setItem('asem_promo','ASEM10');$('promoMessage').textContent=t('promoApplied')}
+ else {$('promoMessage').textContent=t('promoInvalid')}
+ renderCart();
+}
+function openHistory(){
+ $('historyItems').innerHTML=orders.length?orders.slice().reverse().map(o=>`<div class="history-item"><b>${t('orderNumber')}${o.number}</b> <span class="status-pill">${o.status}</span><p style="font-size:11px;color:var(--muted)">${o.date} · ${money(o.total)}</p><div style="font-size:11px">${o.items.map(i=>`${i.name} × ${i.qty}`).join('<br>')}</div><small>${o.address}</small></div>`).join():`<div class="cart-empty">${t('noOrders')}</div>`;
+ $('historyModal').classList.add('open');
+}
+function openAdmin(){
+ let totalSales=orders.reduce((s,o)=>s+o.total,0);
+ $('adminContent').innerHTML=`<p style="font-size:11px;color:var(--muted)">${t('adminDemo')}</p><div class="admin-grid"><div class="admin-stat"><small>${lang==='ru'?'Товаров':'Тауар саны'}</small><b>${products.length}</b></div><div class="admin-stat"><small>${lang==='ru'?'Заказов':'Тапсырыс саны'}</small><b>${orders.length}</b></div><div class="admin-stat"><small>${lang==='ru'?'Сумма заказов':'Тапсырыс сомасы'}</small><b>${money(totalSales)}</b></div></div><h3 style="color:var(--purple)">${lang==='ru'?'Управление товарами':'Тауарларды басқару'}</h3>${products.map(p=>`<div class="admin-product"><div><b>${p.name}</b><br><small>${p.brand} · ${lang==='ru'?'Остаток':'Қойма'}: ${p.stock}</small></div><div><input type="number" min="0" id="price_${p.id}" value="${p.price}" aria-label="price"><button class="mini-action" onclick="saveAdminProduct('${p.id}')">${t('save')}</button></div></div>`).join('')}<h3 style="color:var(--purple);margin-top:20px">${t('addProduct')}</h3><div class="field"><label>${t('productTitle')}</label><input id="newProductName" placeholder="${t('productTitle')}"></div><div class="field"><label>${t('productPrice')}</label><input id="newProductPrice" type="number" min="1" placeholder="5000"></div><div class="field"><label>${t('stockLabel')}</label><input id="newProductStock" type="number" min="0" value="10"></div><button class="btn" onclick="addAdminProduct()">${t('addProduct')}</button>`;
+ $('adminModal').classList.add('open');
+}
+function saveAdminProduct(id){
+ let p=products.find(x=>x.id===id),price=Number($('price_'+id).value);
+ if(!p||!Number.isFinite(price)||price<0){notify('Бағаны дұрыс енгізіңіз');return}
+ p.price=price;persist();render();openAdmin();notify(t('adminSaved'));
+}
+function addAdminProduct(){
+ let name=$('newProductName').value.trim(),price=Number($('newProductPrice').value),stock=Number($('newProductStock').value);
+ if(!name||price<=0||!Number.isFinite(stock)||stock<0){notify(t('fillFields'));return}
+ products.push({id:'p'+Date.now(),name,brand:'Әсем',price,category:'care',stock,sold:0,desc:lang==='ru'?'Новый товар магазина':'Дүкеннің жаңа тауары',arrival:new Date().toISOString().slice(0,10),time:new Date().toLocaleTimeString(),image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80',rating:5});
+ persist();render();openAdmin();notify(t('adminSaved'));
+}
+
+function details(id){
+ let p=products.find(x=>x.id===id);if(!p)return;
+ let discounted=p.oldPrice&&p.oldPrice>p.price;
+ $('detailContent').innerHTML=`<div class="detail"><img src="${p.image}" alt="${p.name}"><div><div class="tag">${p.brand}</div><h3>${p.name}</h3><div class="rating">★ ${p.rating||'4.8'} · ${p.sold||0} ${t('sold')}</div><div class="price">${money(p.price)} ${discounted?`<span class="old">${money(p.oldPrice)}</span>`:''}</div><p>${p.desc}</p><div class="detail-meta"><b>${t('brand')}:</b> ${p.brand}<br><b>${t('stock')}:</b> ${p.stock} дана<br><b>Дүкенге келген күні:</b> ${p.arrival||'—'}<br><b>Келген уақыты:</b> ${p.time||'—'}</div><button class="btn" style="margin-top:12px" onclick="addToCart('${p.id}')">${t('buy')}</button></div></div><div class="modal-comments"><b style="color:var(--purple)">Осы тауарға пікірлер</b>${reviews.filter(r=>r.product===p.name).map(r=>`<div class="comment"><b>${r.user}</b> · ${'★'.repeat(r.rating)}<br>${r.text}</div>`).join('')||'<p style="font-size:11px;color:#92869d">Бұл тауарға әлі пікір жазылмаған.</p>'}</div>`;
+ $('detailModal').classList.add('open');
+}
+function openAuth(){$('authModal').classList.add('open')}
+function closeModal(id){$(id).classList.remove('open')}
+function login(){let name=$('userName').value.trim(),email=$('userEmail').value.trim(),pass=$('userPass').value;if(!name||!email||!pass){notify(t('fillFields'));return}currentUser={name,email};localStorage.setItem('asem_user',JSON.stringify(currentUser));closeModal('authModal');render();notify(t('welcome')+name+'!')}
+function logout(){currentUser=null;localStorage.removeItem('asem_user');$('accountBtn').textContent=t('login');$('accountBtn').onclick=openAuth;notify(t('logout'))}
+function addReview(){if(!currentUser){notify(t('reviewLogin'));openAuth();return}let text=$('reviewText').value.trim();if(!text){notify(t('reviewText'));return}reviews.push({user:currentUser.name,product:$('reviewProduct').value,rating:+$('reviewRating').value,text,date:new Date().toLocaleDateString(lang==='ru'?'ru-RU':'kk-KZ')});$('reviewText').value='';persist();render();notify(t('reviewAdded'))}
+function tick(){let d=new Date();$('clock').textContent=d.toLocaleTimeString(lang==='ru'?'ru-RU':'kk-KZ');$('today').textContent=d.toLocaleDateString(lang==='ru'?'ru-RU':'kk-KZ',{weekday:'long',year:'numeric',month:'long',day:'numeric'})}
+$('search').addEventListener('input',render);tick();setInterval(tick,1000);applyLang();render();updateFeatureCounts();
+</script>
+
+</body></html>
